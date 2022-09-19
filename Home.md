@@ -4,7 +4,7 @@ Following are tested with 0.29 firmware:
 
 |Game|FW Tested|Status|Notes|
 |---|---|---|---|
-|20th Century Video Almanac (USA).bin | 0.29 |  -Doesn't work| PF 1.0.1 |
+|20th Century Video Almanac (USA).bin | 0.29 |  - Doesn't work | PF 1.0.1 |
 |3D Atlas (Europe).bin | 0.29 | Works | |
 |3D Atlas (USA).bin | 0.29 | Works | |
 |3DO Game Guru (USA, Europe).bin | 0.29 | Works | |
