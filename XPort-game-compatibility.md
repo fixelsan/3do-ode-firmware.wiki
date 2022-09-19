@@ -1,6 +1,4 @@
-XPort compatibility list
-
-Following are tested with 0.29 firmware:
+XPort compatibility list. For XPort ODE with 0.29 (pre-production) firmware only. FZ1 Internal features 100% compatibility.
 
 |Game|FW Tested|Status|Notes|
 |---|---|---|---|
