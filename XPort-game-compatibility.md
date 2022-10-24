@@ -1,4 +1,4 @@
-XPort compatibility list. For XPort ODE with 0.57 firmware only. FZ1 Internal ODE features 100% compatibility.
+XPort game compatibility and caveats list. For XPort ODE with 0.57 firmware only.
 
 |Game|FW Tested|Status|Notes|
 |---|---|---|---|
